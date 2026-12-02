@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090909">
+<meta name="description" content="אורי הפקות — הפקות וידאו, צילום אירועים, שידורים חיים, פודקאסטים, עריכה ותוכן דיגיטלי. יוצרים חוויה שנשארת.">
+<title>אורי הפקות | יוצרים חוויה שנשארת</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#090909;--panel:#111;--panel2:#171717;--gold:#d5ad68;--gold2:#f0d5a1;--white:#f5f2ec;--muted:#aaa49a;--line:#292723;--max:1200px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--white);font-family:Heebo,Arial,sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(var(--max),calc(100% - 48px));margin:auto}.topline{height:3px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+header{position:fixed;inset:3px 0 auto;z-index:20;background:#090909d9;backdrop-filter:blur(18px);border-bottom:1px solid #ffffff12}.nav{height:78px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:.02em}.brandmark{width:42px;height:42px;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold);font-size:17px;font-weight:900;transform:rotate(45deg)}.brandmark span{transform:rotate(-45deg)}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:.22em;font-weight:500;margin-top:-5px}.links{display:flex;gap:30px;color:#c9c4bb;font-size:14px}.links a:hover{color:var(--gold)}.navcta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:12px 22px;border:1px solid var(--gold);color:#17130d;background:var(--gold);font-weight:800;transition:.25s}.navcta:hover,.btn:hover{background:var(--gold2);transform:translateY(-2px)}.btn.outline{background:transparent;color:var(--white);border-color:#ffffff45}.btn.outline:hover{border-color:var(--gold);color:var(--gold)}
+.menu{display:none;background:none;border:1px solid #ffffff30;color:white;padding:8px 12px}
+.hero{min-height:760px;display:flex;align-items:center;position:relative;overflow:hidden;padding:150px 0 100px;background:linear-gradient(90deg,#090909 5%,#090909df 42%,#09090960 100%),linear-gradient(0deg,#090909 0%,transparent 30%),url('https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=2000&q=85') center/cover}
+.hero:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 18% 50%,#d5ad6814,transparent 55%);pointer-events:none}.hero-content{position:relative;z-index:1;max-width:740px}.eyebrow{color:var(--gold);font-size:13px;font-weight:700;letter-spacing:.18em;display:flex;align-items:center;gap:12px}.eyebrow:before{content:"";width:36px;height:1px;background:var(--gold)}h1{font-size:clamp(48px,7.4vw,92px);line-height:1.05;letter-spacing:-.045em;margin:24px 0;font-weight:900}h1 em{font-style:normal;color:var(--gold)}.hero p{font-size:19px;color:#c7c2b9;max-width:570px;line-height:1.9;margin:0 0 34px}.actions{display:flex;gap:14px;flex-wrap:wrap}.hero-note{display:flex;align-items:center;gap:14px;margin-top:64px;color:#b4aea4;font-size:13px}.hero-note strong{color:var(--gold);font-size:28px}.hero-note .sep{height:34px;width:1px;background:#ffffff35}
+.section{padding:110px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:48px}.kicker{color:var(--gold);font-size:12px;letter-spacing:.18em;font-weight:800}.section h2{font-size:clamp(34px,5vw,58px);line-height:1.12;margin:12px 0 0;letter-spacing:-.035em}.section-head p{color:var(--muted);max-width:400px;margin:0;line-height:1.9}.services{background:#0e0e0e}.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}.service{background:#101010;padding:34px 30px;min-height:250px;transition:.3s;position:relative;overflow:hidden}.service:hover{background:#171512}.service:after{content:"";position:absolute;bottom:0;right:0;width:0;height:2px;background:var(--gold);transition:.3s}.service:hover:after{width:100%}.num{color:var(--gold);font-size:12px;letter-spacing:.12em}.service-icon{font-size:25px;color:var(--gold);margin:22px 0 10px}.service h3{font-size:22px;margin:0 0 9px}.service p{margin:0;color:var(--muted);font-size:14px;line-height:1.9}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}.about-visual{min-height:480px;position:relative;background:url('https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=1200&q=85') center/cover}.about-visual:before{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid var(--gold);z-index:-1}.about-copy p{color:var(--muted);font-size:16px;line-height:2}.statrow{display:flex;gap:42px;margin-top:36px}.stat strong{display:block;color:var(--gold);font-size:38px;line-height:1}.stat span{font-size:12px;color:var(--muted)}
+.portfolio{background:#0e0e0e}.portfolio-grid{display:grid;grid-template-columns:1.2fr .8fr .8fr;gap:14px}.work{height:310px;position:relative;overflow:hidden;background:#1a1a1a}.work:first-child{height:420px;grid-row:span 2}.work img{width:100%;height:100%;object-fit:cover;filter:brightness(.72);transition:.6s}.work:hover img{transform:scale(1.06);filter:brightness(.9)}.work-label{position:absolute;inset:auto 0 0;padding:55px 22px 20px;background:linear-gradient(transparent,#000c)}.work-label small{color:var(--gold)}.work-label h3{margin:4px 0;font-size:21px}.portfolio-note{color:var(--muted);font-size:13px;margin-top:18px}
+.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:26px}.step{border-top:1px solid var(--gold);padding-top:20px}.step b{font-size:12px;color:var(--gold);letter-spacing:.1em}.step h3{font-size:20px;margin:14px 0 6px}.step p{font-size:14px;color:var(--muted);line-height:1.9;margin:0}
+.cta{padding:90px 0;background:linear-gradient(110deg,#17130e,#0d0d0d 65%);border-block:1px solid #ffffff12}.cta-inner{display:flex;align-items:center;justify-content:space-between;gap:30px}.cta h2{font-size:clamp(34px,5vw,55px);margin:10px 0}.cta p{color:var(--muted);margin:0}
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px}.contact-info p{color:var(--muted);line-height:1.9}.contact-item{padding:18px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:20px}.contact-item span{color:var(--muted);font-size:13px}.contact-item strong{direction:ltr;color:var(--gold);font-weight:600}
+form{display:grid;gap:14px}input,textarea,select{width:100%;background:#121212;border:1px solid #333;color:white;padding:15px 16px;font:inherit;outline:none}input:focus,textarea:focus,select:focus{border-color:var(--gold)}textarea{min-height:130px;resize:vertical}form .btn{cursor:pointer;width:100%}.formhint{color:var(--muted);font-size:12px}
+footer{border-top:1px solid var(--line);padding:28px 0;color:#8c877e;font-size:12px}.foot{display:flex;justify-content:space-between;gap:20px;align-items:center}.foot strong{color:var(--white)}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}.reveal.visible{opacity:1;transform:none}
+@media(max-width:850px){.links{display:none;position:absolute;top:78px;right:0;left:0;background:#0c0c0c;padding:22px 24px;flex-direction:column;gap:18px;border-bottom:1px solid var(--line)}.links.open{display:flex}.navcta{display:none}.menu{display:block}.hero{min-height:680px}.service-grid{grid-template-columns:repeat(2,1fr)}.about-grid{gap:45px}.portfolio-grid{grid-template-columns:1fr 1fr}.work:first-child{grid-row:auto;height:310px}.process-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.wrap{width:min(100% - 36px,var(--max))}.nav{height:68px}.brandmark{width:36px;height:36px}.hero{min-height:690px;padding:130px 0 75px;background-position:58% center}h1{font-size:51px}.hero p{font-size:16px}.hero-note{margin-top:45px}.section{padding:78px 0}.section-head{display:block}.section-head p{margin-top:18px}.service-grid{grid-template-columns:1fr}.service{min-height:210px;padding:28px}.about-grid,.contact-grid{grid-template-columns:1fr;gap:42px}.about-visual{min-height:330px;margin-left:15px}.statrow{gap:28px}.stat strong{font-size:32px}.portfolio-grid{grid-template-columns:1fr}.work,.work:first-child{height:280px}.process-grid{grid-template-columns:1fr 1fr;gap:30px 18px}.cta-inner{display:block}.cta .btn{margin-top:25px}.foot{flex-direction:column;align-items:flex-start}}
+</style>
+</head>
+<body>
+<div class="topline"></div>
+<header><div class="wrap nav">
+<a class="brand" href="#home" aria-label="אורי הפקות - דף הבית"><div class="brandmark"><span>א</span></div><div>אורי הפקות<small>ORI PRODUCTIONS</small></div></a>
+<nav class="links" id="navlinks"><a href="#home">ראשי</a><a href="#services">השירותים שלנו</a><a href="#about">אודות</a><a href="#portfolio">העבודות שלנו</a><a href="oriplus.html">אורי+</a><a href="#contact">יצירת קשר</a></nav>
+<a class="navcta" href="#contact">בואו נדבר <span>↗</span></a><button class="menu" id="menu" aria-label="פתיחת תפריט">☰</button>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap"><div class="hero-content reveal">
+<div class="eyebrow">ORI PRODUCTIONS · מאז 2015</div>
+<h1>רגעים גדולים.<br><em>הפקות שנשארות.</em></h1>
+<p>מהרעיון הראשון ועד התוצאה על המסך — צילום, וידאו, שידורים חיים ותוכן דיגיטלי. אנחנו כאן כדי להפוך את הסיפור שלכם לחוויה שאי אפשר לפספס.</p>
+<div class="actions"><a class="btn" href="#contact">בואו ניצור משהו יחד <span>↙</span></a><a class="btn outline" href="#portfolio">לצפייה בעבודות</a></div>
+<div class="hero-note"><strong>169+</strong><span>סרטונים והפקות<br>שנוצרו לאורך הדרך</span><i class="sep"></i><span>יצירה. דיוק.<br>תשומת לב לפרטים.</span></div>
+</div></div></section>
+<section class="section services" id="services"><div class="wrap"><div class="section-head reveal"><div><div class="kicker">WHAT WE DO · 01</div><h2>כל מה שצריך.<br>במקום אחד.</h2></div><p>מעטפת הפקה יצירתית וטכנולוגית שמחברת בין אנשים, תוכן ורגעים — עם חשיבה על כל פרט בדרך.</p></div>
+<div class="service-grid">
+<article class="service reveal"><span class="num">01 / VIDEO</span><div class="service-icon">▣</div><h3>הפקות וידאו</h3><p>סרטוני תדמית, קליפים, תוכן לרשתות והפקות מיוחדות — מהתכנון ועד העריכה הסופית.</p></article>
+<article class="service reveal"><span class="num">02 / PHOTO</span><div class="service-icon">◉</div><h3>צילום אירועים</h3><p>תיעוד מקצועי של אירועים, הופעות ורגעים חד-פעמיים, עם עין לסיפור שמאחורי הפריים.</p></article>
+<article class="service reveal"><span class="num">03 / LIVE</span><div class="service-icon">⌁</div><h3>שידורים חיים</h3><p>הפקת שידורי לייב, ניהול תמונה וסאונד, גרפיקה ושידור לפלטפורמות הדיגיטליות.</p></article>
+<article class="service reveal"><span class="num">04 / PODCAST</span><div class="service-icon">◖</div><h3>פודקאסטים ואולפן</h3><p>צילום והקלטת תוכן, סאונד, עריכה והכנת פרקים להפצה בפלטפורמות השונות.</p></article>
+<article class="service reveal"><span class="num">05 / POST</span><div class="service-icon">✳</div><h3>עריכה וכתוביות</h3><p>עריכת וידאו, התאמת פורמטים, כתוביות בעברית ותוכן מוכן לפרסום ולצפייה.</p></article>
+<article class="service reveal"><span class="num">06 / DIGITAL</span><div class="service-icon">⌘</div><h3>דיגיטל ונוכחות ברשת</h3><p>אתרי אינטרנט, ערוצי YouTube, רשתות חברתיות ותוכן שמחבר את המותג לקהל.</p></article>
+</div></div></section>
+<section class="section" id="about"><div class="wrap about-grid"><div class="about-visual reveal" role="img" aria-label="מצלמת קולנוע בהפקת וידאו"></div><div class="about-copy reveal"><div class="kicker">A LITTLE ABOUT US · 02</div><h2>מאחורי כל פריים<br>יש סיפור.</h2><p>נעים להכיר, אני אורי עמרן. מאז 2015 אני חי ונושם יצירה, צילום והפקת תוכן. עם השנים הרחבתי את העשייה מעולם הווידאו לעולמות הצילום, השידורים החיים והדיגיטל.</p><p>אני מאמין בשילוב בין יצירתיות, מקצועיות ויחס אישי. כל פרויקט מתחיל בהקשבה לרעיון שלכם וממשיך בתכנון, ביצוע והקפדה על הפרטים הקטנים — עד שהתוצאה מרגישה בדיוק כמו שדמיינתם.</p><div class="statrow"><div class="stat"><strong>2015</strong><span>תחילת הדרך</span></div><div class="stat"><strong>169+</strong><span>סרטונים שנוצרו</span></div><div class="stat"><strong>360°</strong><span>חשיבה על כל הפרטים</span></div></div></div></div></section>
+<section class="section portfolio" id="portfolio"><div class="wrap"><div class="section-head reveal"><div><div class="kicker">SELECTED WORK · 03</div><h2>העבודה מדברת.</h2></div><p>כל הפקה היא עולם בפני עצמו. כאן נציג מבחר מהעשייה, מהאירועים ומהסיפורים שקיבלו חיים דרך העדשה.</p></div>
+<div class="portfolio-grid">
+<div class="work reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=1000&q=85" alt="הופעה חיה מול קהל"><div class="work-label"><small>LIVE / EVENTS</small><h3>הופעות ואירועים</h3></div></div>
+<div class="work reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=800&q=85" alt="צילום וידאו מקצועי"><div class="work-label"><small>VIDEO PRODUCTION</small><h3>הפקות וידאו</h3></div></div>
+<div class="work reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=800&q=85" alt="אולפן הקלטות"><div class="work-label"><small>STUDIO</small><h3>אולפן ופודקאסטים</h3></div></div>
+<div class="work reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=800&q=85" alt="זמר מופיע על במה"><div class="work-label"><small>ARTISTS</small><h3>אמנים ומוזיקה</h3></div></div>
+<div class="work reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1551818255-e6e10975bc17?auto=format&fit=crop&w=800&q=85" alt="ציוד צילום והפקה"><div class="work-label"><small>CREATIVE</small><h3>תוכן ויצירה</h3></div></div>
+</div><p class="portfolio-note">* התמונות כאן משמשות להמחשה עיצובית. בהמשך נחליף אותן בעבודות המקוריות שלך ובקישורים לסרטונים.</p>
+</div></section>
+<section class="section"><div class="wrap"><div class="section-head reveal"><div><div class="kicker">THE PROCESS · 04</div><h2>מרעיון לתוצאה.<br>בארבעה צעדים.</h2></div><p>תהליך פשוט, שקוף ומדויק שמאפשר לנו להתמקד במה שחשוב באמת — ליצור תוצאה מעולה.</p></div><div class="process-grid">
+<div class="step reveal"><b>01 — מקשיבים</b><h3>מכירים את הסיפור</h3><p>מבינים את המטרה, הקהל והרעיון שמאחורי הפרויקט.</p></div>
+<div class="step reveal"><b>02 — מתכננים</b><h3>בונים את הקונספט</h3><p>מגדירים כיוון יצירתי, תכנון הפקה ולוחות זמנים.</p></div>
+<div class="step reveal"><b>03 — מפיקים</b><h3>יוצאים לדרך</h3><p>צילום, הקלטה, שידור או יצירה — עם תשומת לב לכל פרט.</p></div>
+<div class="step reveal"><b>04 — משיקים</b><h3>מגיעים לתוצאה</h3><p>עריכה, ליטוש ומסירת התוכן בפורמט המתאים לכם.</p></div>
+</div></div></section>
+<section class="cta"><div class="wrap cta-inner"><div><div class="kicker">LET'S CREATE SOMETHING</div><h2>יש לכם רעיון? בואו נדבר.</h2><p>ספרו לנו מה אתם מתכננים — ונחשוב יחד איך להפוך אותו להפקה הבאה.</p></div><a class="btn" href="#contact">מתחילים ליצור <span>↙</span></a></div></section>
+<section class="section" id="contact"><div class="wrap contact-grid"><div class="contact-info reveal"><div class="kicker">GET IN TOUCH · 05</div><h2>הפרויקט הבא<br>שלכם מתחיל כאן.</h2><p>רוצים להפיק סרטון, לתעד אירוע, להרים שידור חי או לבנות נוכחות דיגיטלית? נשמח לשמוע מכם.</p><div class="contact-item"><span>טלפון</span><strong>03-9086143</strong></div><div class="contact-item"><span>אימייל</span><strong dir="ltr">Ori.Productions@mail.com</strong></div><div class="contact-item"><span>WhatsApp</span><strong dir="ltr">+972 3-9086143</strong></div></div>
+<form class="reveal" id="contactForm"><input id="name" name="name" placeholder="איך קוראים לכם?" required><input id="email" name="email" type="email" placeholder="כתובת אימייל (לא חובה)"><input id="subject" name="subject" placeholder="במה תרצו שנעזור?"><textarea id="message" name="message" placeholder="ספרו לנו קצת על הפרויקט..." required></textarea><button class="btn" type="submit">שליחת פנייה ב-WhatsApp <span>↗</span></button><div class="formhint">בלחיצה תיפתח שיחת WhatsApp עם פרטי הפנייה, ללא שמירת מידע באתר.</div></form>
+</div></section>
+</main>
+<footer><div class="wrap foot"><div><strong>אורי הפקות · ORI PRODUCTIONS</strong><br>יוצרים חוויה שנשארת.</div><div>© <span id="year"></span> Ori Productions. כל הזכויות שמורות.</div><a href="#home">חזרה למעלה ↑</a></div></footer>
+<script>
+const menu=document.getElementById('menu'),links=document.getElementById('navlinks');
+menu.addEventListener('click',()=>links.classList.toggle('open'));
+links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));
+document.getElementById('year').textContent=new Date().getFullYear();
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+document.getElementById('contactForm').addEventListener('submit',e=>{
+ e.preventDefault();
+ const name=document.getElementById('name').value.trim(),email=document.getElementById('email').value.trim(),subject=document.getElementById('subject').value.trim(),message=document.getElementById('message').value.trim();
+ const body=['שלום, הגעתי דרך האתר של אורי הפקות.','שם: '+name,email?'אימייל: '+email:'',subject?'נושא: '+subject:'','פרטים: '+message].filter(Boolean).join('\n');
+ window.open('https://wa.me/97239086143?text='+encodeURIComponent(body),'_blank','noopener');
+});
+</script>
+</body></html>
