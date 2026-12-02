@@ -20,6 +20,35 @@ footer{border-top:1px solid #222;color:#888;padding:26px 0;font-size:12px}.foot{
 @media(max-width:850px){.wrap{width:calc(100% - 36px)}.nav{gap:17px}.navlinks{display:none}.search{width:145px}.hero{min-height:570px;height:70vh}.hero-art{left:-5%;width:60%;opacity:.6}.rail{grid-auto-columns:72%}.brand img{height:42px}}
 @media(max-width:560px){header{height:66px}.nav{gap:9px}.brand img{height:37px;max-width:125px}.brand-plus{font-size:23px}.navright{gap:7px}.search{width:112px;padding:8px;font-size:12px}.channel{padding:8px 9px;font-size:11px}.hero{min-height:570px;height:78vh}.hero-content{padding-bottom:44px}.hero h1{font-size:55px}.hero p{font-size:15px}.hero-meta{font-size:11px}.btn{padding:11px 14px;font-size:13px}.row-head h2{font-size:19px}.rail{grid-auto-columns:82%}.poster{min-height:155px}.subscribe{display:block;padding:22px}.subscribe .btn{margin-top:17px}.intro-logo{width:min(78vw,360px)}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+/* CINEMATIC VISUAL CATALOG */
+.hero{background-image:linear-gradient(0deg,#080808 0%,#080808b8 18%,transparent 74%),linear-gradient(90deg,#080808 0%,#080808a8 34%,#08080820 100%),url('https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=2200&q=90');background-position:center 38%;background-size:cover}
+.hero:before{background:linear-gradient(0deg,#080808 0%,#080808a8 17%,transparent 74%),linear-gradient(90deg,#080808 0%,#08080885 34%,transparent 100%)}
+.hero-art{left:7%;top:10%;width:43%;height:70%;border:1px solid #d5ad6840;background:linear-gradient(135deg,#d5ad6820,#ffffff05 50%,#0000);backdrop-filter:blur(1px)}
+.rail{grid-auto-columns:minmax(260px,1fr);gap:16px;padding:12px 3px 28px;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.poster{min-height:190px;aspect-ratio:16/9;border-radius:7px;box-shadow:0 10px 30px #0007}
+.poster:before{background-image:var(--poster-image),var(--poster-bg,linear-gradient(135deg,#312619,#111));background-size:cover;background-position:center;opacity:.92}
+.poster:after{background:linear-gradient(0deg,#000f 0%,#0008 36%,transparent 100%),linear-gradient(90deg,#0005,transparent 70%)}
+.poster-content{inset:auto 19px 17px}
+.poster h3{font-size:22px;text-shadow:0 2px 12px #000}
+.poster-kicker{color:#f0d5a1;text-shadow:0 2px 8px #000}
+.poster.music{--poster-image:url('https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=1000&q=85');--poster-bg:linear-gradient(135deg,#a87537,#111)}
+.poster.events{--poster-image:url('https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=1000&q=85');--poster-bg:linear-gradient(135deg,#665b88,#09090d)}
+.poster.live{--poster-image:url('https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=1000&q=85');--poster-bg:linear-gradient(135deg,#a53a35,#10090a)}
+.poster.interviews{--poster-image:url('https://images.unsplash.com/photo-1560472354-b33ff0c44a43?auto=format&fit=crop&w=1000&q=85');--poster-bg:linear-gradient(135deg,#47716d,#0b1112)}
+.poster.behind{--poster-image:url('https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1000&q=85');--poster-bg:linear-gradient(135deg,#8c6a42,#0d0b08)}
+.poster.plus{--poster-image:url('https://images.unsplash.com/photo-1489599849927-2ee91));
+.poster.plus{--poster-image:url('https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=85');--poster-bg:linear-gradient(135deg,#a88a55,#080808)}
+.poster:hover{transform:scale(1.045) translateY(-3px);box-shadow:0 20px 42px #000b}
+.content{padding-top:30px;padding-bottom:12px}
+.row-head{margin-bottom:8px}
+.row-head h2{font-size:25px}
+.catalog-note{border-radius:4px;background:linear-gradient(100deg,#191313,#111);border-right-width:4px}
+.subscribe{border-radius:6px;padding:34px 38px;background:linear-gradient(105deg,#281b18,#111 70%),url('https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1200&q=75') center/cover;border-color:#50302d;box-shadow:0 20px 60px #0007}
+@media(max-width:850px){.rail{grid-auto-columns:72%}.hero{background-position:58% center}}
+@media(max-width:560px){.rail{grid-auto-columns:84%}.poster{min-height:175px}.hero{background-position:60% center}.hero-art{left:-8%;width:68%}.row-head h2{font-size:21px}}
+
 </style>
 </head>
 <body>
